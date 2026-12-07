@@ -1,0 +1,43 @@
+# Node / Remotion
+node_modules/
+.remotion/
+build/
+out/
+*.tsbuildinfo
+
+# Python / uv / Manim
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+media/
+
+# Generated & external media assets (keep code repository lightweight)
+public/audio/
+public/video/
+火星坐标系 配音/
+video-motion-design/
+
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aac
+*.flp
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.ai
+*.psd
+*.svg
+*.srt
+*.txt
+
+# OS / Editor
+.DS_Store
+Thumbs.db
